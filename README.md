@@ -1,6 +1,6 @@
 # Collin Shumway
 
-Independent iOS developer and hardware researcher. I build outdoor mapping tools and investigate embedded Linux devices.
+Independent iOS developer and hardware researcher. I build outdoor mapping tools and investigate embedded Linux devices. I publish iPhone and iPad apps under my own name. [Collin Shumway on the App Store](https://apps.apple.com/us/developer/collin-shumway/id6840501108)
 
 ## Motoqua · iOS development
 
